@@ -23,7 +23,7 @@ jobs:
       # if the two build on different JDKs, a JDK-specific finding can pass CI and fail the
       # release, which is the worst time to discover it.
       - name: Set up Java (21 daemon + 25 toolchain)
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: 'temurin'
           java-version: |
